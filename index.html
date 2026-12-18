@@ -7,7 +7,7 @@
     <meta name="robots" content="noindex">
     <title>Шпицмэн — груминг-салон в Балашихе</title>
     <link rel="icon" href="data:,">
-    <link rel="stylesheet" crossorigin href="./assets/index-DsdZXn2J.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-C57yzU98.css">
   </head>
   <body>
     <svg width="0" height="0" aria-hidden="true" style="position:absolute">
@@ -19,11 +19,17 @@
                                -3 -3 -3 9 0"/>
       </filter>
     </svg>
-    <header>
-      <span class="brand" role="img" aria-label="Шпицмэн"></span>
-      <address class="location">Балашиха, ул. Фадеева, 4</address>
-      <a class="phone" href="tel:+79268333898">+7 (926) 833-38-98</a>
-    </header>
+    <div class="masthead">
+      <header>
+        <span class="brand" role="img" aria-label="Шпицмэн"></span>
+        <button class="menu-toggle" type="button" aria-label="Контакты салона"
+          aria-controls="contacts" aria-expanded="false" hidden></button>
+        <address id="contacts">
+          <a class="location" href="https://yandex.ru/maps/?text=Балашиха%2C%20ул.%20Фадеева%2C%204">Балашиха, ул. Фадеева, 4</a>
+          <a class="phone" href="tel:+79268333898">+7 (926) 833-38-98</a>
+        </address>
+      </header>
+    </div>
     <main>
       <div class="copy">
         <h1>Груминг<br>с характером<span>.</span></h1>
@@ -41,5 +47,27 @@
           alt="Пушистый рыжий шпиц наклонил голову и смотрит в камеру">
       </picture>
     </main>
+    <script>
+      const bar = document.querySelector('header')
+      const toggle = bar.querySelector('.menu-toggle')
+      const isOpen = () => toggle.getAttribute('aria-expanded') === 'true'
+      const closeMenu = () => toggle.setAttribute('aria-expanded', 'false')
+      toggle.hidden = false
+      toggle.addEventListener('click', () => toggle.setAttribute('aria-expanded', String(!isOpen())))
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && isOpen()) {
+          closeMenu()
+          toggle.focus()
+        }
+      })
+      document.addEventListener('pointerdown', event => {
+        if (!bar.contains(event.target)) closeMenu()
+      })
+      bar.querySelector('#contacts').addEventListener('click', closeMenu)
+      document.addEventListener('focusin', event => {
+        if (!bar.contains(event.target)) closeMenu()
+      })
+      matchMedia('(max-width: 700px)').addEventListener('change', closeMenu)
+    </script>
   </body>
 </html>
