@@ -7,9 +7,9 @@
     <meta name="robots" content="noindex">
     <title>Шпицмэн — груминг-салон в Балашихе</title>
     <link rel="icon" href="data:,">
-    <link rel="stylesheet" crossorigin href="./assets/index-C57yzU98.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-Bqq91u8X.css">
   </head>
-  <body>
+  <body id="top">
     <svg width="0" height="0" aria-hidden="true" style="position:absolute">
       <filter id="logo-paper" color-interpolation-filters="sRGB">
         <!-- Fade only near-white paper without changing the source logo. -->
@@ -22,31 +22,152 @@
     <div class="masthead">
       <header>
         <span class="brand" role="img" aria-label="Шпицмэн"></span>
-        <button class="menu-toggle" type="button" aria-label="Контакты салона"
+        <button class="menu-toggle" type="button" aria-label="Меню и контакты"
           aria-controls="contacts" aria-expanded="false" hidden></button>
-        <address id="contacts">
-          <a class="location" href="https://yandex.ru/maps/?text=Балашиха%2C%20ул.%20Фадеева%2C%204">Балашиха, ул. Фадеева, 4</a>
-          <a class="phone" href="tel:+79268333898">+7 (926) 833-38-98</a>
-        </address>
+        <div id="contacts">
+          <nav aria-label="Разделы сайта">
+            <a href="#services">Услуги</a>
+            <a href="#visit">Первый визит</a>
+            <a href="#faq">Вопросы</a>
+          </nav>
+          <address>
+            <a class="location" href="https://yandex.ru/maps/?text=Балашиха%2C%20ул.%20Фадеева%2C%204">Балашиха, ул. Фадеева, 4</a>
+            <a class="phone" href="tel:+79268333898">+7 (926) 833-38-98</a>
+          </address>
+        </div>
       </header>
     </div>
     <main>
-      <div class="copy">
-        <h1>Груминг<br>с характером<span>.</span></h1>
-        <p class="intro">Стрижки и бережный уход за&nbsp;питомцами. <span>Чтобы каждый хвостик чувствовал себя отлично.</span></p>
-        <a class="booking" href="tel:+79268333898" aria-label="Записаться на груминг по телефону">Записаться на груминг</a>
-        <p class="rating"><strong>5,0</strong> · 87 оценок на Яндекс Картах</p>
-        <p class="award">Хорошее место 2026</p>
-      </div>
-      <picture>
-        <source media="(max-width: 600px)"
-          srcset="./assets/hero-pomeranian-720-DGp90uwa.webp 720w, ./assets/hero-pomeranian-BNR7Dxvg.webp 1122w"
-          sizes="90vw">
-        <img class="portrait" src="./assets/hero-pomeranian-BNR7Dxvg.webp"
-          fetchpriority="high" width="1122" height="1402"
-          alt="Пушистый рыжий шпиц наклонил голову и смотрит в камеру">
-      </picture>
+      <section class="hero" aria-label="Шпицмэн">
+        <div class="copy">
+          <h1>Груминг<br>с характером<span>.</span></h1>
+          <p class="intro">Стрижки и бережный уход за&nbsp;питомцами. <span>Чтобы каждый хвостик чувствовал себя отлично.</span></p>
+          <a class="booking" href="tel:+79268333898" aria-label="Записаться на груминг по телефону">Записаться на груминг</a>
+          <p class="rating"><strong>5,0</strong> · 87 оценок на Яндекс Картах</p>
+          <p class="award">Хорошее место 2026</p>
+        </div>
+        <picture>
+          <source media="(max-width: 600px)"
+            srcset="./assets/hero-pomeranian-720-DGp90uwa.webp 720w, ./assets/hero-pomeranian-BNR7Dxvg.webp 1122w"
+            sizes="90vw">
+          <img class="portrait" src="./assets/hero-pomeranian-BNR7Dxvg.webp"
+            fetchpriority="high" width="1122" height="1402"
+            alt="Пушистый рыжий шпиц наклонил голову и смотрит в камеру">
+        </picture>
+      </section>
+
+      <section class="block services" id="services" aria-labelledby="services-title">
+        <h2 id="services-title">Какой уход выбрать<span>?</span></h2>
+        <div class="pair">
+          <article>
+            <img src="./assets/yorkie-Bc8DL1xc.webp" alt="Йоркширский терьер с аккуратно подстриженной мордочкой у грумера"
+              width="1320" height="880" loading="lazy">
+            <h3>Комплексный груминг</h3>
+            <p>Когда пора обновить стрижку. Можно убрать длину на корпусе, округлить мордочку и придать форму лапкам.</p>
+          </article>
+          <article>
+            <img src="./assets/maltese-DPZb8Vso.webp" alt="Белая мальтийская болонка в полотенце после купания"
+              width="1320" height="880" loading="lazy">
+            <h3>Гигиенический уход</h3>
+            <p>Между стрижками, когда длину хочется сохранить, а шерсть уже лезет в глаза. Обсудите с мастером уход за мордочкой, лапами и когтями.</p>
+          </article>
+        </div>
+        <div class="estimate">
+          <h3>Сколько стоит?</h3>
+          <p>Назовите породу и вес питомца. Расскажите, когда его в последний раз стригли и есть ли колтуны. Так мастер сможет оценить стоимость и время работы.</p>
+          <a class="action" href="tel:+79268333898">Уточнить цену</a>
+        </div>
+      </section>
+
+      <section class="note" aria-labelledby="note-title">
+        <div>
+          <h2 id="note-title">Как стричь<span>?</span></h2>
+          <p>Выберите, что оставить, а что изменить. Скопируйте пожелания в заметки или покажите экран мастеру.</p>
+        </div>
+        <form id="preferences" hidden>
+          <div class="options" role="radiogroup" aria-labelledby="body-label">
+            <span id="body-label">Корпус</span>
+            <label><input type="radio" name="body" value="Сохранить длину на корпусе.">Оставить длину</label>
+            <label><input type="radio" name="body" value="Подстричь корпус покороче.">Покороче</label>
+          </div>
+          <div class="options" role="radiogroup" aria-labelledby="face-label">
+            <span id="face-label">Мордочка</span>
+            <label><input type="radio" name="face" value="Сделать мордочку круглой.">Округлить</label>
+            <label><input type="radio" name="face" value="Только убрать шерсть у глаз.">Открыть глаза</label>
+          </div>
+          <div class="options" role="radiogroup" aria-labelledby="paws-label">
+            <span id="paws-label">Лапки</span>
+            <label><input type="radio" name="paws" value="Оставить лапки пушистыми.">Попушистее</label>
+            <label><input type="radio" name="paws" value="Подровнять шерсть по контуру лап.">По контуру</label>
+          </div>
+          <p id="result" aria-live="polite"></p>
+          <div class="controls">
+            <button type="button" id="copy-note" class="action" disabled>Скопировать</button>
+            <button type="reset" disabled>Сбросить</button>
+          </div>
+          <p role="status" id="feedback"></p>
+        </form>
+        <noscript>Например, «Длину на корпусе оставить, мордочку округлить, лапки подровнять по контуру».</noscript>
+      </section>
+
+      <section class="block pair visit" id="visit" aria-labelledby="visit-title">
+        <img src="./assets/poodle-DxtwfUfk.webp" alt="Рыжий пудель с красным мячом" width="1122" height="1402" loading="lazy">
+        <div>
+          <h2 id="visit-title">Первый визит<span>.</span></h2>
+          <h3>Найдите фото стрижки</h3>
+          <p>Подойдёт и старый снимок вашего питомца. Покажите, что особенно понравилось, например длина шерсти на ушках или форма хвоста.</p>
+          <h3>Расскажите о привычках</h3>
+          <p>Боится фена? Не любит, когда трогают лапы? Скажите об этом при записи. Заодно расскажите, что обычно помогает питомцу успокоиться.</p>
+          <h3>Оставьте время на прогулку</h3>
+          <p>Перед визитом спокойно пройдитесь с собакой. В салоне дайте ей минутку осмотреться и познакомиться с мастером.</p>
+        </div>
+      </section>
+
+      <section class="block faq" id="faq" aria-labelledby="faq-title">
+        <div>
+          <h2 id="faq-title">Частые<br> вопросы<span>.</span></h2>
+          <a href="tel:+79268333898" class="inline-link">Спросить по телефону</a>
+        </div>
+        <div>
+          <details>
+            <summary>Как часто приходить на груминг?</summary>
+            <p>Зависит от шерсти и стрижки. Если пряди быстро спутываются за ушами или закрывают глаза, отметьте, через сколько недель это происходит. Вместе с мастером подберите интервал между визитами.</p>
+          </details>
+          <details>
+            <summary>Можно прийти со щенком?</summary>
+            <p>При записи назовите возраст и породу щенка. Расскажите, пробовали ли вы дома расчёсывать его и сушить феном. Обсудите с мастером, когда прийти и с чего начать.</p>
+          </details>
+          <details>
+            <summary>Что делать, если есть колтуны?</summary>
+            <p>Расскажите, где они появились и насколько плотно прилегают к коже. Перед стрижкой обсудите с мастером, какую длину получится сохранить.</p>
+          </details>
+          <details>
+            <summary>Можно остаться рядом с собакой?</summary>
+            <p>Согласуйте это заранее по телефону. Расскажите, как собака переносит разлуку и как ведёт себя в вашем присутствии на процедурах.</p>
+          </details>
+          <details>
+            <summary>Как перенести запись?</summary>
+            <p>Позвоните в салон по номеру <a href="tel:+79268333898">+7 (926) 833-38-98</a>. Назовите кличку питомца, дату и время визита, затем договоритесь о новой дате.</p>
+          </details>
+        </div>
+      </section>
     </main>
+    <footer>
+      <div class="contact-panel">
+        <div>
+          <h2>До встречи<br>в Шпицмэне<span>.</span></h2>
+          <a href="tel:+79268333898" class="action">Записаться на груминг</a>
+        </div>
+        <address>
+          <a href="tel:+79268333898">+7 (926) 833-38-98</a>
+          <a class="map" href="https://yandex.ru/maps/?text=Балашиха%2C%20ул.%20Фадеева%2C%204">Балашиха, ул. Фадеева, 4</a>
+        </address>
+      </div>
+      <div class="footline">
+        <a class="rating" href="https://yandex.ru/maps/?text=Шпицмэн%2C%20Балашиха%2C%20ул.%20Фадеева%2C%204"><strong>5,0</strong> · Шпицмэн на Яндекс Картах</a>
+        <a class="back" href="#top" aria-label="Наверх">Наверх</a>
+      </div>
+    </footer>
     <script>
       const bar = document.querySelector('header')
       const toggle = bar.querySelector('.menu-toggle')
@@ -67,7 +188,33 @@
       document.addEventListener('focusin', event => {
         if (!bar.contains(event.target)) closeMenu()
       })
-      matchMedia('(max-width: 700px)').addEventListener('change', closeMenu)
+      matchMedia('(max-width: 1151px)').addEventListener('change', closeMenu)
+
+      const form = document.querySelector('#preferences')
+      const result = document.querySelector('#result')
+      const feedback = document.querySelector('#feedback')
+      const copyNote = document.querySelector('#copy-note')
+      function updateNote() {
+        const note = Array.from(new FormData(form).values()).join(' ')
+        result.textContent = note || 'Здесь появятся ваши пожелания.'
+        feedback.textContent = ''
+        for (const button of form.querySelectorAll('button')) button.disabled = !note
+      }
+      form.hidden = false
+      updateNote()
+      form.addEventListener('change', updateNote)
+      form.addEventListener('reset', () => requestAnimationFrame(updateNote))
+      copyNote.addEventListener('click', async () => {
+        const note = result.textContent
+        try {
+          await navigator.clipboard.writeText(note)
+          if (note === result.textContent) feedback.textContent = 'Заметка скопирована'
+        } catch {
+          if (note !== result.textContent) return
+          window.getSelection().selectAllChildren(result)
+          feedback.textContent = 'Скопируйте выделенный текст вручную'
+        }
+      })
     </script>
   </body>
 </html>
